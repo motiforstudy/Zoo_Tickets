@@ -1,0 +1,21 @@
+{
+  "name": "zoo_tickets",
+  "version": "1.0.0",
+  "description": "\"# Zoo_Tickets\"",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/motiforstudy/Zoo_Tickets.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "bugs": {
+    "url": "https://github.com/motiforstudy/Zoo_Tickets/issues"
+  },
+  "homepage": "https://github.com/motiforstudy/Zoo_Tickets#readme"
+}
